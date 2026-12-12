@@ -1,0 +1,13 @@
+Month,Region,Product,Revenue,Orders,Category
+Jan,North,Atlas,124000,820,Hardware
+Feb,North,Orbit,132000,870,Software
+Mar,North,Atlas,141000,910,Hardware
+Apr,North,Flux,149000,960,Services
+May,North,Orbit,158000,1010,Software
+Jun,North,Atlas,166000,1060,Hardware
+Jan,South,Orbit,98000,710,Software
+Feb,South,Flux,104000,750,Services
+Mar,South,Atlas,112000,790,Hardware
+Apr,South,Orbit,117000,830,Software
+May,South,Flux,124000,870,Services
+Jun,South,Atlas,131000,910,Hardware
